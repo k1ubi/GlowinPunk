@@ -1,7 +1,7 @@
 # Ghostty — GlowinPunk theme
 
 Cyberpunk neon theme for [Ghostty](https://ghostty.org), tuned for long
-reading sessions: every ANSI color is >= 6:1 contrast on the `#0b0f1a`
+reading sessions: every ANSI color is >= 5:1 contrast on the `#141518`
 background (WCAG), and `minimum-contrast = 4.5` stops any program from
 rendering text below AA.
 
@@ -25,7 +25,7 @@ Existing configs are backed up first. Reload with `Cmd+Shift+,` (macOS) or
 
 ## What's in it
 
-- **Palette:** deep navy background, neon cyan / green / magenta / yellow,
+- **Palette:** charcoal background, neon cyan / green / magenta / yellow,
   blue and bright-black lifted so they stay readable.
 - **Cursor:** blinking magenta underscore. Shell integration's `cursor`
   feature is disabled, otherwise Ghostty forces a bar cursor at the prompt.
